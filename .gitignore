@@ -1,0 +1,17 @@
+# Dependencies & build
+node_modules/
+.next/
+out/
+/.amplify/
+*.tsbuildinfo
+next-env.d.ts
+
+# Amplify Gen 3 local state & secrets (never commit)
+amplify.local.json
+.secrets/
+.env
+.env.*
+!.env.example
+
+# OS / misc
+.DS_Store

@@ -1,0 +1,17 @@
+{
+  "name": "scopegate",
+  "backend": {
+    "auth": {
+      "appName": "ScopeGate",
+      "emailAndPassword": {
+        "enabled": true,
+        "minPasswordLength": 10
+      }
+    }
+  },
+  "deploy": {
+    "install": "npm ci",
+    "build": "npx @aws-amplifygen3/adapter-nextjs",
+    "output_directory": ".amplify"
+  }
+}
