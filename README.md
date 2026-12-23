@@ -13,7 +13,7 @@ Persistence, multi-tenant isolation, and audit logging run on **AWS Amplify Gen 
 
 | Layer | Implementation | Security Control |
 |---|---|---|
-| Hosting & SSR | Next.js 15 App Router + `@aws-amplifygen3/adapter-nextjs` | HTTPS, managed AWS WAF, CSP (`connect-src` scoped to `AMPLIFY_BACKEND_URL`), HSTS, `X-Frame-Options: DENY` |
+| Hosting & SSR | Next.js 15 App Router + `@aws-amplifygen3/adapter-nextjs` | HTTPS, CSP (`connect-src` scoped to `AMPLIFY_BACKEND_URL`), HSTS, `X-Frame-Options: DENY` |
 | Auth | Managed Better Auth (`amplify.jsonc` `backend.auth`) | Email/password sign-in, `text` user IDs referencing `auth."user"(id)`, client-side profile upsert |
 | Database | Managed serverless PostgreSQL 17 (`migrations/`) | Forward-only SQL migrations, GIN indexes on `jsonb`, CHECK constraints |
 | Tenant Isolation | `private.my_org_ids()` + per-operation RLS | `SECURITY DEFINER SET search_path = ''` hidden outside `/rest/rpc`; `(select auth.uid())` everywhere |

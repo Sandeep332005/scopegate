@@ -1651,7 +1651,7 @@ export function ScopeGateApp() {
                 <tr>
                   <td><strong>Hosting &amp; API</strong></td>
                   <td className="small">AWS Amplify Gen 3 · Next.js</td>
-                  <td className="small muted">Managed WAF, HTTPS, strict Content Security Policy, HSTS, anti-framing headers</td>
+                  <td className="small muted">HTTPS, strict Content Security Policy, HSTS, anti-framing headers</td>
                 </tr>
                 <tr>
                   <td><strong>Database</strong></td>
