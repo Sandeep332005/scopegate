@@ -1,6 +1,6 @@
 # ScopeGate — MCP Security & Least-Privilege Policy Workbench
 
-> **🔗 Live demo:** `<add your AWS Amplify Hosting URL here>` — signed-out visitors can run a scan and watch Auto-Harden lift a server from grade F to B with no account.
+> **🔗 Live demo:** **https://preview-jm5w--scopegate.amplify.app** — signed-out visitors can run a scan and watch Auto-Harden lift a server from grade F to B with no account.
 > **🎬 Demo video:** `<add your sub-3-minute video link here>`
 
 Built for the **AWS Builder Center "Amplify Your Ideas" Hackathon** (Category: **Commercial Potential**).
